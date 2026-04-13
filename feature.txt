@@ -1,1 +1,2 @@
 This file has been added from feature branch.
+This file has been added from feature branch-2.
